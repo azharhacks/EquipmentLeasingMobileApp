@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EX-001",
+    "name": "CAT 320 Excavator",
+    "category": "Excavators",
+    "dailyRateKes": 18000,
+    "location": "Nairobi",
+    "available": true
+  },
+  {
+    "id": "EX-002",
+    "name": "JCB 3CX Backhoe",
+    "category": "Loaders",
+    "dailyRateKes": 12500,
+    "location": "Kiambu",
+    "available": true
+  },
+  {
+    "id": "GEN-003",
+    "name": "Generator 100KVA",
+    "category": "Generators",
+    "dailyRateKes": 8000,
+    "location": "Nairobi",
+    "available": true
+  },
+  {
+    "id": "TRK-004",
+    "name": "Tipper Truck",
+    "category": "Trucks",
+    "dailyRateKes": 15000,
+    "location": "Nairobi",
+    "available": false
+  }
+]

@@ -1,0 +1,6 @@
+Exception in thread "main" java.io.FileNotFoundException: C:\Users\azhar\.gradle\wrapper\dists\gradle-9.5.0-bin\bvnork1r7n8i6kp5cnkibsc9q\gradle-9.5.0-bin.zip.lck (Access is denied)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:366)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:285)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:231)
+	at org.gradle.wrapper.GradleWrapperMain.main(SourceFile:67)
